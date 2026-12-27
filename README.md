@@ -1,7 +1,7 @@
 # PRABASI: A Multi-Decadal Dataset of Socio-Economic Disparities and Interstate Migration in India
 
 
-This repository contains the first version of the PRABASI dataset prepared for submission to ACM-AI Letters.
+This repository hosts version 1.0.0 of the PRABASI dataset, accompanying the research article titled **“PRABASI: A Multi-Decadal Dataset of Socio-Economic Disparities and Interstate Migration in India,”** accepted for publication in *ACM AI Letters*.
 
 PRABASI is a multi-decadal dataset integrating interstate migration observations with state-level socio-economic, demographic, health, education, and related indicators for India across multiple Census periods.
 
